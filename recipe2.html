@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scrambled Eggs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="recipe1.html">Peanut Butter Sandwich</a></li>
+      <li><a href="recipe2.html">Scrambled Eggs</a></li>
+      <li><a href="recipe3.html">Fruit Salad</a></li>
+      <li><a href="reflection.html">Reflection</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section class="recipe-card recipe-eggs">
+      <h2>Scrambled Eggs</h2>
+      <h3>Ingredients</h3>
+      <button id="toggleBtn">Hide Ingredients</button>
+       <ul id="ingredientsList">
+        <li>2 eggs</li>
+        <li>A little butter or oil</li>
+        <li>Salt & pepper</li>
+      </ul>
+      <h3>Instructions</h3>
+      <ol>
+        <li>Crack eggs into a bowl, add salt and pepper, and whisk well.</li>
+        <li>Melt butter or heat oil in a pan on medium heat.</li>
+        <li>Add eggs and gently stir until cooked and fluffy.</li>
+      </ol>
+    </section>
+  </main>
+  <script>
+    // The script below relies on correctly written id attributes above.
+    const btn = document.getElementById('toggleBtn');
+    const list = document.getElementById('ingredientsList');
+    let shown = true;
+    btn.addEventListener('click', function() {
+      shown = !shown;
+      list.style.display = shown ? 'block' : 'none';
+      btn.textContent = shown ? 'Hide Ingredients' : 'Show Ingredients';
+    });
+  </script>
+</body>
+</html>
